@@ -64,7 +64,7 @@ def plot_pca_clusters(df, columns_to_scale, columns_to_cluster_profile, cluster_
     )
     plt.title(title)
     plt.savefig('pca_plot.png')
-    plt.show()
+    #plt.show()
 
     # Ensure Revenue is included in the aggregation columns
     if 'Revenue' not in columns_to_cluster_profile:
